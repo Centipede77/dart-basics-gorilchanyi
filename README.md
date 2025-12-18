@@ -1,2 +1,21 @@
-A sample command-line application with an entrypoint in `bin/`, library code
-in `lib/`, and example unit test in `test/`.
+# Dart Basics — Gorilchanyi
+
+Практична робота 4: **Основи мови Dart**  
+Дисципліна: Програмування для мобільних платформ
+
+Цей репозиторій містить 5 робочих консольних програм (Task 1–5) для демонстрації:
+- змінних і типів даних (null safety),
+- функцій (в т.ч. рекурсія та functional programming),
+- ООП (класи, наслідування, поліморфізм, CRUD),
+- колекцій (List/Set/Map) та обробки даних,
+- асинхронного програмування (Future/Stream) та роботи з файлами (JSON).
+
+---
+
+## Вимоги
+- **Dart SDK 3.0.0+**
+- Windows (проєкт розроблявся локально на диску D:)
+
+Перевірка версії Dart:
+```bash
+dart --version
